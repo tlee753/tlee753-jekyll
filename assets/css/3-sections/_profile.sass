@@ -1,0 +1,36 @@
+#profile
+  height: 800px
+  width: 100%
+
+  #profile-background
+    position: fixed
+    background:
+      image: url(/assets/img/travel/Switzerland/Geneva/Geneva-43.webp)
+      position: 70% center
+      size: cover
+    height: 100vh
+    width: 100%
+
+  .profile-text
+    z-index: 2
+    position: absolute
+    left: 50%
+    top: 12%
+    transform: translateX(-50%)
+    text-align: center
+    max-width: 640px
+    min-width: 240px
+    margin: 0 auto
+    font:
+      size: 24px
+      weight: 700
+    color: $theme-tertiary
+    text-shadow: 1px 1px 1px $theme-primary
+    padding: 10px 20px
+    border-radius: 10px
+    backdrop-filter: blur(10px)
+    -webkit-backdrop-filter: blur(10px)
+
+    i
+      color: $theme-primary
+      text-shadow: 1px 1px 1px white

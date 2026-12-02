@@ -1,0 +1,92 @@
+#slider
+  background: linear-gradient(to left, ghostwhite, $theme-secondary)
+  position: relative
+
+  #slider-lockup
+    height: 400px
+    overflow: hidden
+
+    a
+      #slider-title
+        text-align: center
+        z-index: 1
+        position: absolute
+        top: calc(0% + 10px)
+        left: 50%
+        transform: translateX(-50%)
+        margin: 0 auto
+        padding: 10px 0px
+        background: $theme-blue-glass
+        color: $theme-tertiary
+        width: 200px
+        backdrop-filter: blur(5px)
+        -webkit-backdrop-filter: blur(5px)
+        border-radius: 5px
+
+        &:hover
+          color: $theme-primary
+          background: $theme-glass
+
+    .slider-button
+      z-index: 1
+      position: absolute
+      top: 50%
+      height: 50px
+      width: 50px
+      background: $theme-glass
+      display: flex
+      align-items: center
+      justify-content: space-around
+      font:
+        size: 24px
+        weight: 700
+      color: $theme-primary
+      transform: translateY(-50%)
+      backdrop-filter: blur(5px)
+      -webkit-backdrop-filter: blur(5px)
+      -moz-user-select: none
+      -webkit-user-select: none
+      user-select: none
+      border-radius: 5px
+
+      &:hover
+        background: $theme-blue-glass
+        color: $theme-tertiary
+        cursor: pointer
+
+    .left
+      left: calc(0% + 10px)
+
+    .right
+      right: calc(0% + 10px)
+
+    a
+      .slider-image
+        position: relative
+        background:
+          size: cover
+          position: center center
+        height: 100%
+        width: 100%
+
+        .slider-label
+          position: absolute
+          text-align: center
+          bottom: calc(0% + 10px)
+          left: 50%
+          transform: translateX(-50%)
+          color: $theme-tertiary
+          background-color: $theme-blue-glass
+          margin: 0
+          padding: 10px 0
+          width: 200px
+          font:
+            size: 16px
+            weight: 400
+          backdrop-filter: blur(5px)
+          -webkit-backdrop-filter: blur(5px)
+          border-radius: 5px
+
+          &:hover
+            color: $theme-primary
+            background: $theme-glass

@@ -1,0 +1,38 @@
+footer
+  border-top: 10px solid $theme-primary
+  border-bottom: 10px solid $theme-primary
+  border-radius: 5px
+  height: 150px
+  background:
+    color: $theme-tertiary
+    // image: url(/assets/img/footer/footer.webp)
+    size: cover
+    position: 50% 75%
+  -webkit-background-size: cover
+  -moz-background-size: cover
+  -o-background-size: cover
+  display: flex
+  margin: 20px auto 0
+  
+  #footer-content
+    margin: 40px auto
+    text-align: center
+    
+    nav
+      .footer-link
+        margin: 0 10px
+        color: $theme-blue-glass
+        font:
+          size: 20px
+          weight: 500
+        &:hover,
+        &:focus
+          color: $theme-secondary
+
+    #copyright
+      text-transform: uppercase
+      text-align: center
+      color: $theme-secondary
+      margin-top: 10px
+      font:
+        size: 18px

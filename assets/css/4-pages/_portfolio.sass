@@ -1,0 +1,120 @@
+#portfolio
+  margin: 0
+  padding: 0
+
+  .portfolio-unit
+    margin: 0 auto
+    display: flex
+    position: relative
+    cursor: pointer
+    overflow: hidden
+    min-height: 200px
+
+    &:first-child
+
+      .portfolio-background
+        padding-top: calc(15% + 50px)
+
+      .portfolio-overlay
+        bottom: calc(50% - 25px)
+
+    .portfolio-background
+      transform: scale(1)
+      transition: transform 2s ease-in-out
+      -moz-transition: transform 2s ease-in-out
+      -web-kit-transition: transform 2s ease-in-out
+      overflow: hidden
+      width: 100%
+      padding-top: 15%
+      background:
+        position: center center
+        size: cover
+        repeat: no-repeat
+
+      &:hover
+        transform: scale(1.05)
+
+    .portfolio-overlay
+      position: absolute
+      max-width: 480px
+      background-color: $theme-glass
+      color: $theme-primary
+      font-size: 24px
+      text-align: center
+      left: 50%
+      bottom: 50%
+      transform: translate(-50%, 50%)
+      padding: 10px
+      transition: color, background-color 0.5s ease-in-out
+      border-radius: 5px
+      backdrop-filter: blur(5px)
+      -webkit-backdrop-filter: blur(5px)
+
+      &:hover
+        color: $theme-tertiary
+        background-color: $theme-blue-glass
+
+.portfolio-page
+  position: relative
+  background:
+    size: cover
+    position: center
+    repeat: no-repeat
+    attachment: fixed
+  -webkit-background-size: cover
+  -moz-background-size: cover
+  -o-background-size: cover
+  padding: 80px 5px 30px
+  margin: 0
+
+  .portfolio-content
+    position: relative
+    background: $theme-glass
+    backdrop-filter: blur(10px)
+    -webkit-backdrop-filter: blur(10px)
+    max-width: 1024px
+    margin: 0 auto
+    padding: 10px 0px
+    border-radius: 5px
+    color: $theme-secondary
+
+    h3
+      text-align: center
+      color: $theme-primary
+      margin: 0
+
+    div
+      margin: 0
+      padding: 0
+
+    p
+      padding: 0 10px
+      margin: 0
+
+    ul
+      text-align: left
+
+    table
+      margin: 0 auto
+
+    img
+      display: block
+      margin: 0 auto
+      max-width: 100%
+      border-radius: 5px
+
+    li
+      padding-right: 10px
+
+    h1, h2, h4
+      padding-left: 10px
+
+    h4
+      margin-bottom: 0
+
+    hr
+      margin: 10px 10px
+      border: 0
+      height: 2px
+      background: $theme-primary
+      background-image: linear-gradient(to right, $theme-secondary, $theme-primary, $theme-secondary)
